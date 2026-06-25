@@ -1,1 +1,1 @@
-# ArraysDeObjetos-Act2
+# Actividad2_Arrays_Objetos

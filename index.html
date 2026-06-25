@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automotores</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Automotores</h1>
+    </header>
+
+    <form>
+        <h2>Carga de presupuestos</h2>
+
+        <label>
+            Marca:
+            <input type="text" id="m" required>
+        </label>
+
+        <label>
+            Precio de lista:
+            <input type="number" id="p" min="1" step="0.01" required>
+        </label>
+
+        <label>
+            Cliente:
+            <input type="text" id="c" required>
+        </label>
+
+        <button type="button" id="ing">Ingresar presupuesto</button>
+    </form>
+
+    <form>
+        <h2>Buscar presupuesto</h2>
+
+        <input type="text" id="busCliente" placeholder="Ingrese cliente" required>
+
+        <button type="button" id="buscar">Buscar</button>
+    </form>
+
+    <div id="salida"></div>
+
+    <div id="salidaBusqueda"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
